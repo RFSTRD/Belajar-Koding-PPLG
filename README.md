@@ -30,8 +30,7 @@ folder so projects can reference common images without duplication.
 | 11 | Exam-Preparation | UKC/UKK practice exams, past test replicas |
 | 12 | School-Admin-Pages | Administrative/school management interface mockups |
 | 13 | Learning-Media | Interactive learning media and presentations |
-| 14 | Assessment-Quizzes | Quiz templates and assessment interfaces |
-| 15 | Videos-and-Presentations | Video embeds and slide materials |
+| 14 | Videos-and-Presentations | Video embeds and slide materials |
 | — | shared-assets/ | Consolidated images (logos, icons, hero images) and videos |
 
 ## Naming Convention
